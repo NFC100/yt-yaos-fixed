@@ -1,0 +1,18 @@
+{
+  "name": "Наш VPN YouTube Proxy",
+  "type": "list",
+  "items": [
+    {
+      "title": "ШАГ 1: Привязать IP вашего ПК/Телефона",
+      "icon": "https://img.icons8.com/ios-filled/50/settings.png",
+      "input": "my_phone_ip",
+      "value": "192.168.31.",
+      "action": "key:local_server_ip"
+    },
+    {
+      "title": "ШАГ 2: Открыть поиск видео",
+      "icon": "https://img.icons8.com/ios-filled/50/search--v1.png",
+      "action": "panel:http://{key:local_server_ip}:8080/search_panel"
+    }
+  ]
+}
